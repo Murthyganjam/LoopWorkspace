@@ -8,7 +8,7 @@ class TestSOWWorkflow(unittest.TestCase):
 
     def setUp(self):
         # Create a temporary data directory for testing
-        self.test_dir = 'smart_sow_tool/test_data'
+        self.test_dir = 'test_data'
         if not os.path.exists(self.test_dir):
             os.makedirs(self.test_dir)
 
@@ -17,8 +17,8 @@ class TestSOWWorkflow(unittest.TestCase):
         # Since DataManager uses hardcoded paths (bad practice usually, but fine for this prototype),
         # we will back up the real files and restore them later.
 
-        self.real_data_dir = 'smart_sow_tool/data'
-        self.backup_dir = 'smart_sow_tool/data_backup'
+        self.real_data_dir = 'data'
+        self.backup_dir = 'data_backup'
 
         if os.path.exists(self.real_data_dir):
             shutil.move(self.real_data_dir, self.backup_dir)
