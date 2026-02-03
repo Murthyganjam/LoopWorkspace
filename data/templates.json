@@ -1,0 +1,10 @@
+{
+    "Managed Project": {
+        "description": "Deliverable-based engagement with defined milestones.",
+        "sections": ["Project Scope", "Deliverables", "Milestones", "Acceptance Criteria", "Payment Terms"]
+    },
+    "Managed Services": {
+        "description": "Ongoing service delivery with SLAs and KPIs.",
+        "sections": ["Service Scope", "SLAs", "KPIs", "Governance Model", "Pricing Model"]
+    }
+}
